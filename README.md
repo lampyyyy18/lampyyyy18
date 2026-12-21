@@ -1,10 +1,3 @@
-## Hey there 👋
-
-I'm Kean, a 2nd year student at the University of Melbourne.
-
-I'm very interested in probability, building machine learning models and exploring the wider use of machine learning in various domains.
-
-My tech stack is as follows:
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -23,11 +16,6 @@ My tech stack is as follows:
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0+-blue?logo=sqlalchemy&style=for-the-badge)
 ![Psycopg2](https://img.shields.io/badge/psycopg-3.1.18%2B-green?logo=psycopg)
 
-
-**Fun facts**
-- I love Twenty One Pilots (please come Australia...)
-- I have one cat I've had for 9 years :)
-- My hobbies include boxing, running and reading
 
 <!--
 **lampyyyy18/lampyyyy18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
